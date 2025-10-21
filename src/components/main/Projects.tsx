@@ -114,6 +114,7 @@ export default function Projects(){
 
     return (
         <StyledMain>
+            <title>Projects | Resume</title>
             <StyledH2>Projects</StyledH2>
             <StyledMainSection>
                 <StyledH3>Github</StyledH3>

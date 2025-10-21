@@ -39,6 +39,7 @@ export default function Achievements(){
 
     return (
         <StyledMain>
+            <title>Achievements | Resume</title>
             <StyledH2>Achievements</StyledH2>
             <ImageContent>
                 <ImageParagraph>

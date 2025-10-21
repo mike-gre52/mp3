@@ -33,7 +33,7 @@ export default function Education(){
     `
     return (
         <StyledMain>
-            <title>Home | Resume</title>
+            <title>Education | Resume</title>
             <StyledH2>Education</StyledH2>
 
             <StyledMainSection>

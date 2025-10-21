@@ -41,8 +41,8 @@ export default function Experiences(){
 
     return(
         <StyledMain>
+            <title>Experiences | Resume</title>
             <StyledH2>Experience</StyledH2>
-
             <StyledMainSection>
                 <StyledH3>Software Engineer Intern at Inflectra Corporation <StyledTextDate>May 2025 - August 2025</StyledTextDate></StyledH3>
                 <StyledP>Worked on Agile development team attending daily scrums and other weekly meetings</StyledP>

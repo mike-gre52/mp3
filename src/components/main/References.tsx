@@ -45,9 +45,9 @@ export default function References(){
 
     return (
         <StyledMain>
+            <title>References | Resume</title>
             <StyledMainSection>
             <StyledH2>References</StyledH2>
-
                 <StyledH3>Professional</StyledH3>
                 <StyledTable>
                     <tr>

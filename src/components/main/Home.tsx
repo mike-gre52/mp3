@@ -42,7 +42,7 @@ export default function Home(){
 
     return(
                 <StyledMain>
-
+                    <title>Home | Resume</title>
                     <ImageContent>
                         <StyledH2>Home</StyledH2>
                         <ImageParagraph>

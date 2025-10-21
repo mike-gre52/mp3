@@ -39,6 +39,7 @@ export default function Certifications(){
 
     return (
         <StyledMain>
+            <title>Certifications | Resume</title>
             <StyledH2>Certifications</StyledH2>
             <ImageContent>
                 <ImageParagraph>
